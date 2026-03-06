@@ -1,0 +1,23 @@
+---
+description: Контекст проекта бизнес-аналитики: документация, ТЗ, финансы
+alwaysApply: true
+---
+
+# Проект бизнес-аналитики
+
+## Структура репозитория
+
+- **context/** — контекст для документов: `PROJECT_CONTEXT.md` (цели, стейкхолдеры, границы), `GLOSSARY.md` (термины).
+- **docs/project/** — описание проекта, устав, планы.
+- **docs/specifications/** — технические задания (ТЗ).
+- **docs/financial/** — финансовые документы (сметы, КП, расчёты).
+- **diagrams/processes/**, **diagrams/architecture/** — диаграммы (Mermaid, draw.io).
+- **negotiations/meetings/** — протоколы встреч; **negotiations/decisions/** — принятые решения.
+- **templates/** — шаблоны: `specification-template.md`, `financial-template.md`.
+
+## При подготовке документов
+
+1. Перед написанием ТЗ или финансового документа по возможности читать `context/PROJECT_CONTEXT.md` и `context/GLOSSARY.md`.
+2. Использовать шаблоны из `templates/` как основу, если пользователь не указал иное.
+3. Соблюдать единообразие терминов по глоссарию.
+4. Предлагать сохранять новые документы в соответствующие папки: ТЗ → `docs/specifications/`, финансовые → `docs/financial/`, решения по переговорам → `negotiations/decisions/`.
